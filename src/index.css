@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", Arial, sans-serif;
+  --font-mono: Consolas, "Courier New", monospace;
+}
+
+.ide-ai-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid #c8c8c8;
+  background: #eaeaea;
+  cursor: pointer;
+}
+
+.ide-ai-icon:hover:not(:disabled) {
+  background: #e0e8f4;
+}
+
+.ide-ai-icon:disabled {
+  color: #999;
+  cursor: default;
+}
+
+.assistant-dots {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+  padding-inline: 3px;
+}
+
+.assistant-dots span {
+  width: 4px;
+  height: 4px;
+  background: #6a6a6a;
+  border-radius: 50%;
+  animation: assistant-dot 900ms ease-in-out infinite;
+}
+
+.assistant-dots span:nth-child(2) { animation-delay: 110ms; }
+.assistant-dots span:nth-child(3) { animation-delay: 220ms; }
+
+@keyframes assistant-dot {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .assistant-dots span { animation: none; }
+}

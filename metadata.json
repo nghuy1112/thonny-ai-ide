@@ -1,0 +1,6 @@
+{
+  "name": "Thonny IDE",
+  "description": "A 100% pixel-perfect desktop-style Thonny Python IDE clone with full interactive Python REPL, variables inspector, real-time plotting, error assistant, and script simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
